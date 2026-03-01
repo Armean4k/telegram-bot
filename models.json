@@ -1,0 +1,12 @@
+{
+    "active_model": "nemotron",
+    "models": {
+        "nemotron": "nvidia/nemotron-3-nano-30b-a3b:free",
+        "fallback": "google/gemini-flash-1.5"
+    },
+    "settings": {
+        "temperature": 0.1,
+        "max_tokens": 1000,
+        "top_p": 1
+    }
+}
